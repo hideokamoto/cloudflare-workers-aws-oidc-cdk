@@ -29,6 +29,8 @@ npm trust github cloudflare-workers-aws-oidc-cdk --file publish.yml --repo hideo
 
 5. npmのpackage settingsでPublishing accessを開き、`Require two-factor authentication and disallow tokens`を選びます。
 
+trusted publisher設定は、最初のOIDC publish成功まで2日でexpiredになります。次回releaseをすぐ行わない場合は、trusted publisherの設定を次回release前まで延期してください。
+
 ## 2回目以降
 
 `main`でversionを上げてtagをpushします。tag名は`package.json`のversionへ`v`を付けた文字列と一致させてください。

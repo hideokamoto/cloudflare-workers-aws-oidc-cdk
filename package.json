@@ -1,0 +1,52 @@
+{
+  "name": "cloudflare-workers-aws-oidc-cdk",
+  "version": "0.1.0",
+  "description": "TypeScript AWS CDK constructs for Cloudflare Workers OIDC federation with AWS IAM",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hideokamoto/cloudflare-workers-aws-oidc-cdk.git"
+  },
+  "keywords": [
+    "aws-cdk",
+    "cloudflare-workers",
+    "oidc",
+    "iam",
+    "construct"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist coverage",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepack": "pnpm build"
+  },
+  "peerDependencies": {
+    "aws-cdk-lib": "^2.200.0",
+    "constructs": "^10.8.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "^22.0.0",
+    "aws-cdk-lib": "2.279.0",
+    "constructs": "10.8.1",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=22"
+  }
+}
